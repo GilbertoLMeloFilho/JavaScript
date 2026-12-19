@@ -1,11 +1,17 @@
+
 //element.offsetWidth / element.offsetHeight
 const caixa = document.getElementById("caixa")
 console.log("Altura offset: ", caixa.offsetHeight) //retorna o valor de altura (vertical), tamanho TOTAL do elemento incluindo bordas e padding.
+
 console.log("Largura offset: ", caixa.offsetWidth) //retorna o valor de largura (horizontal), tamanho TOTAL do elemento incluindo bordas e padding.
+
+
 
 //element.clientWidth / element.clientHeight
 console.log("Altura client: ", caixa.clientHeight) ////retorna o valor de largura (horizontal), tamanho somente do conteúdo + padding.
 console.log("Largura client: ", caixa.clientWidth) //retorna o valor de altura (vertical), tamanho somente do conteúdo + padding.
+
+
 
 //element.scrollTop / element.scrollHeight
 console.log(caixa.scrollTop) //retorna quantos pixels o usuario ja rolou para baixo de um scroll

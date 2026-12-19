@@ -1,8 +1,11 @@
+//manipulando DOM- paginas web
+
 document.title = "DOM - alterado"; // document => referenciase ao documento como um todo, descendo o nivel de ramo, title o titulo que esta dentro da pagina
 document.body.style.backgroundColor = "gray"; // desce o nivel de referencia, o backgrand esta dentro de style que esta dentro de body que esta no documento
 setTimeout(function name(params) { // função setTimeout seta um tempo para algo acontecer
     document.getElementById("PrimTit").innerHTML = "Mais um titulo novo" //innerHTML é usado para escrever algo ou reescrever com formatação (CSS)  | innertext tbm escreve porem sem formatacao
 }, 3000); //o tempo esta em milisegundos | 1 segunto = 1000 milisegundos
+
 
 
 //Funções de seleção de elemento
@@ -29,11 +32,11 @@ document.querySelectorAll(".segundo")[1].innerHTML = "Selecionado por querySelec
 
 //Função de valores
 let nome = ""
-function armazenarNome (){
+function armazenarNome (event){
     nome = document.getElementById("nome").value //a função value pega o valor de dentro de um input HTML
     event.preventDefault() //nao deixa a pagina recaregar ao dar submit
 }
-function MostarNome(){
+function MostarNome(event){
     document.getElementById("caixa").innerText = nome
     event.preventDefault()
 }
@@ -51,3 +54,4 @@ document.getElementById("textContent").textContent = "<i>textContent</i>" //rees
 //Write
 document.write("document.write") //função write escreve na tela de forma simples sem lugar expecifico e sem tag no HTML, a escrita vai para o final da pagina
 document.write("<h1>document.write</h1>"); //função write aceita tags
+
